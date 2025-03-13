@@ -16,4 +16,4 @@ keywords = ["egui", "toast", "notification"]
 members = ["demo"]
 
 [dependencies]
-egui = { path = "../egui/crates/egui", default-features = false }
+egui = { git = "https://gitee.com/happydpc/egui", default-features = false }
