@@ -17,3 +17,6 @@ members = ["demo"]
 
 [dependencies]
 egui = { version = "0.33", default-features = false }
+
+[patch.crates-io]
+egui = { git = "https://github.com/emilk/egui.git", rev = "fa4cfec777c9ea21b8643f77b6a26561da44aad0" }
